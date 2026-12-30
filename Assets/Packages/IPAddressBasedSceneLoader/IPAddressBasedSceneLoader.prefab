@@ -46,6 +46,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   <LoadDelayTimeSec>k__BackingField: 10
+  <LoadImmediatelyKey>k__BackingField: 13
   <LoadSceneParameters>k__BackingField:
     m_LoadSceneMode: 0
     m_LocalPhysicsMode: 0
